@@ -6,7 +6,7 @@ def search_student():
     found = False
 
     try:
-        with open("temp.csv", "r") as file:
+        with open("final.csv", "r") as file:
             reader = csv.reader(file)
 
             print("\n------ Student Details ------")

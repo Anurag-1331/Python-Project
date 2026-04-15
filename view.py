@@ -3,7 +3,7 @@
 import csv
 def view_students():
     try:
-        with open("temp.csv","r") as file:
+        with open("final.csv","r") as file:
             reader = csv.reader(file)
             next(reader)
             print("\n-------Students Record---------")

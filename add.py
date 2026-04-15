@@ -16,22 +16,23 @@
 
 
 import csv
+import os
 
 
 def add_student():
-    file_exists = os.path.exists("temp.csv")
+    file_exists = os.path.exists("final.csv")
 
     # collect existing roll numbers
     existing_rolls = set()
     if file_exists:
-        with open("temp.csv", "r") as file:
+        with open("final.csv", "r") as file:
             reader = csv.reader(file)
             rows = list(reader)[1:]  # skip header
             for row in rows:
                 if row:
                     existing_rolls.add(row[0])
 
-    with open("temp.csv", "a", newline="") as file:
+    with open("final.csv", "a", newline="") as file:
         writer = csv.writer(file)
 
         # write header if file is new

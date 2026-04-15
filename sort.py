@@ -45,7 +45,7 @@ import csv
 
 def sort_students():
     try:
-        with open("temp.csv", "r") as file:
+        with open("final.csv", "r") as file:
             reader = csv.reader(file)
             rows = list(reader)
 

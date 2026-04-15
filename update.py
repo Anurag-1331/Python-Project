@@ -5,11 +5,11 @@ def update_student():
     roll = input("Enter Roll No to update: ")
     found = False
 
-    with open("temp.csv", "r") as file:
+    with open("final.csv", "r") as file:
         reader = csv.reader(file)
         rows = list(reader)
 
-    with open("temp.csv", "w", newline="") as file:
+    with open("final.csv", "w", newline="") as file:
         writer = csv.writer(file)
 
         for row in rows:

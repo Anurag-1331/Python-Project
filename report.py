@@ -2,7 +2,7 @@ import csv
 
 def generate_report():
     try:
-        with open("temp.csv", "r") as file:
+        with open("final.csv", "r") as file:
             reader = csv.reader(file)
             rows = list(reader)
 
